@@ -1,0 +1,125 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+header.header1{
+    display: flex;
+    padding: 15px 150px 15px 150px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #212429;
+}
+.hicon{
+    color: #faf8f5;
+}
+div.right , div.left{
+    display: flex;
+}
+span{
+    font-size: larger;
+    color: #faf8f5;
+}
+header.header2{
+    margin: 2% 40% 4% 40%;
+    text-align: center;
+}
+header>h1{
+    line-height: 50px;
+    color:#82827e ;
+}
+header p{
+    font-size: larger;
+    margin-bottom: 15px;
+    line-height: 25px ;
+    color: #b2b2b3;
+}
+header a{
+    font-size: large;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 5px;
+}
+header>a#hlink{
+background-color: #0d6cfe;
+color:#dde1e9;
+ font-size: larger;
+text-decoration: none;
+}
+header>a#hlink1{
+    background-color: #6c757c;
+    color: #dde1e9;
+    font-size: larger;
+    text-decoration: none;
+}
+#hlink:hover{
+    background-color: red;
+} 
+#hlink1:hover{
+    background-color: red;
+}
+div.mdiv{
+    display: flex;
+    justify-content: center;
+}
+main{
+    margin:0 10%;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(3,1fr); 
+}
+main>section{
+    width: 95%;
+    border: 1px solid rgb(0, 0, 0, 0.2);
+    margin: 2%;
+    
+}
+main p{
+    width: 100%;
+    padding: 0 10px;
+    color: #afb1b8;
+}
+main>section>a{
+    border: 1px solid black;
+    text-decoration: none;
+    color: #afb1b8;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 4% 11%;
+    align-items: center;
+}
+footer p{
+    width: 50%;
+    color:#b5b9ba ;
+}
+footer a{
+    color: #618cc9;
+}
+@media(max-width: 600px){
+    header.header1{
+    display: flex;
+    padding: 15px 15px 15px 15px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: lightgray;
+}
+    header.header2{
+    margin: 2% 2% 4% 2%;
+}
+main{
+    grid-template-columns: 1fr;
+    padding: 0 12px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 50px;
+    align-items: center;
+}
+footer p{
+width: 50%;
+}
+}
+
+
